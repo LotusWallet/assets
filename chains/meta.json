@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-10-14T05:14:25Z",
+  "generatedAt": "2026-12-07T07:53:32Z",
   "generator": "tools/sync_chainlist.py",
-  "chainlistEntries": 2809,
+  "chainlistEntries": 2946,
   "counts": {
     "total": 49,
     "evmMainnet": 30,
@@ -15,9 +15,9 @@
   "skippedChainIds": [],
   "chainlist": {
     "source": "https://chainid.network/chains.json",
-    "fetchedAt": "2026-10-14T05:14:25Z",
-    "sha256": "8c3fa76b474195e86330bb871f0a841048d7df9d58dce559259a0810ab4eb346",
-    "bytes": 1194954
+    "fetchedAt": "2026-12-07T07:53:32Z",
+    "sha256": "6519f975a3733440f8341a2184f10284a80d9f387b88d8a09a9158713132cda3",
+    "bytes": 1249422
   },
-  "chainsSha256": "4c6c5de5a054302e57feb30a28c1bec64373e528ac5f27dc0fce59fdec68ca65"
+  "chainsSha256": "a0845ebcc3c99a0c12228432fe8a80e4279b97a6e848901635307ee78c0fefac"
 }
