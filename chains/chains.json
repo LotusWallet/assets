@@ -321,7 +321,8 @@
       "rpcUrls": [
         "https://rpc.linea.build",
         "https://linea-rpc.publicnode.com",
-        "https://linea-rpc.blockreq.com/v1/rpc/public"
+        "https://linea-rpc.blockreq.com/v1/rpc/public",
+        "https://api.blockvectra.com/v1/linea_mainnet/public"
       ],
       "explorerTxUrl": "https://lineascan.build/tx/",
       "explorerAddressUrl": "https://lineascan.build/address/",
@@ -472,13 +473,13 @@
       "coinType": 60,
       "decimals": 18,
       "rpcUrls": [
-        "https://evm.cronos.org",
+        "https://evm.cronos.com",
         "https://cronos-evm-rpc.publicnode.com",
         "https://cronos.drpc.org",
         "https://cronos-rpc.blockreq.com/v1/rpc/public"
       ],
-      "explorerTxUrl": "https://explorer.cronos.org/tx/",
-      "explorerAddressUrl": "https://explorer.cronos.org/address/",
+      "explorerTxUrl": "https://explorer.cronos.com/tx/",
+      "explorerAddressUrl": "https://explorer.cronos.com/address/",
       "supportsEip1559": true,
       "testnet": false,
       "enabled": true
