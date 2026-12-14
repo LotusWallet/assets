@@ -1,8 +1,8 @@
 {
   "source": "https://chainid.network/chains.json",
-  "fetchedAt": "2026-12-07T07:53:32Z",
-  "bytes": 1249422,
-  "sha256": "6519f975a3733440f8341a2184f10284a80d9f387b88d8a09a9158713132cda3",
+  "fetchedAt": "2026-12-14T12:09:24Z",
+  "bytes": 1260024,
+  "sha256": "043affb6406e2d294703c488fb84a419e95e333eb96ef6b73c48d021c9417fa6",
   "mirroredFile": "rpcs.json",
   "note": "chainlist 原始数据原样转存；不要手工编辑此文件。"
 }
